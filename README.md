@@ -4,7 +4,7 @@ Welcome to my personal portfolio website! This project showcases my introduction
 
 🌐 Live Demo
 
-🔗 Portfolio Website: View My Portfolio
+🔗 Portfolio Website: https://yogita760.github.io/yogita.portfolio/
 
 👩‍💻 About the Project
 
